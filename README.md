@@ -5,7 +5,7 @@
 
 
 - 🎓 Atualmente leciono Desenvolvimento de Sistemas no Ensino Médio Técnico
-- 🌍 Trabalho com **PHP, Laravel, JS, Java, MySQL e mais**
+- 🌍 Trabalho com **Python, PHP, Laravel, JS, Java, MySQL e mais**
 
 <div align="center">
   <img src="https://i.imgur.com/3hlN7XG.gif" width="200" alt="PHP Elephant GIF" />
