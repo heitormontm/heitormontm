@@ -25,7 +25,9 @@
 
 <div align="center">
 
-  <img src="assets/nave.jpg" width="400" alt="Starfighter" />
+  <a href="https://www.artstation.com/artwork/oG0eL"><img src="assets/nave.jpg" width="200" alt="Starfighter" /></a>
+  <br />
+  <sub>Arte: <a href="https://www.artstation.com/artwork/oG0eL">Starfighter</a>, por <a href="https://www.artstation.com/spacegooose">space gooose</a></sub>
 
 </div>
 
