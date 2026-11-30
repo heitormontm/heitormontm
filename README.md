@@ -1,4 +1,4 @@
-<p align="center">Olá, me chamo Heitor Macedo 👋</p>
+<p align="center">Oi, me chamo Heitor Macedo </p>
 <h3 align="center">Desenvolvedor backend e educador em tecnologia</h3>
 
 
