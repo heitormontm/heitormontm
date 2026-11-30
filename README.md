@@ -1,8 +1,4 @@
-<h3 align="center">Sou Heitor Macedo </h3>
-<h3 align="center">Desenvolvedor backend e educador em tecnologia</h3>
-
-
-
+<h3 align="center">Sou Heitor Macedo, desenvolvedor e educador em tecnologia</h3>
 
 - 🎓 Professor de Desenvolvimento de Sistemas no Ensino Médio Técnico
 - 🌍 Concentro meu estudo em Arquitetura e Processos de Software, DevOps e Desenvolvimento de Jogos
