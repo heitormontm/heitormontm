@@ -25,7 +25,7 @@
 
 <div align="center">
 
-  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=heitormontm&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="heitormontm's Top Languages](https://i.pinimg.com/1200x/f4/fb/1d/f4fb1d2bbfe37a68533cd7a70272fff5.jpg)" />
+  <img src="assets/nave.jpg" width="400" alt="Starfighter" />
 
 </div>
 
